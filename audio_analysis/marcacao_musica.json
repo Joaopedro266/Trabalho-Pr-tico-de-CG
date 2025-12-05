@@ -1,0 +1,2642 @@
+[
+  {
+    "time": 0.603718820861678,
+    "column": 4,
+    "type": "bonus"
+  },
+  {
+    "time": 1.0681179138321995,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 1.3003174603174603,
+    "column": 4,
+    "type": "bonus"
+  },
+  {
+    "time": 2.020136054421769,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 2.48453514739229,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 2.948934240362812,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 3.4133333333333336,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 3.877732426303855,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 4.365351473922902,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 4.829750566893424,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 5.317369614512471,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 5.7817687074829935,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 6.246167800453515,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 6.733786848072563,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 7.198185941043084,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 7.662585034013605,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 8.150204081632653,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 8.614603174603175,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 9.079002267573696,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 9.566621315192744,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 10.031020408163265,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 10.495419501133787,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 10.983038548752834,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 11.447437641723356,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 11.911836734693878,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 12.399455782312925,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 12.631655328798185,
+    "column": 1,
+    "type": "bonus"
+  },
+  {
+    "time": 13.096054421768708,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 13.351473922902494,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 13.815873015873017,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 14.280272108843537,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 14.744671201814059,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 15.232290249433106,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 15.696689342403628,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 16.184308390022675,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 16.648707482993196,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 17.136326530612244,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 17.600725623582765,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 18.06512471655329,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 18.52952380952381,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 19.017142857142858,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 19.481541950113378,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 19.9459410430839,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 20.17814058956916,
+    "column": 0,
+    "type": "bonus"
+  },
+  {
+    "time": 20.433560090702947,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 21.36235827664399,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 21.849977324263037,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 22.31437641723356,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 22.77877551020408,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 23.26639455782313,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 23.73079365079365,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 24.19519274376417,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 24.659591836734695,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 25.14721088435374,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 25.63482993197279,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 26.09922902494331,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 26.563628117913833,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 27.028027210884353,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 27.515646258503402,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 27.980045351473922,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 28.46766439909297,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 28.93206349206349,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 29.396462585034012,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 29.860861678004536,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 30.34848072562358,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 30.812879818594105,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 31.30049886621315,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 31.764897959183674,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 32.25251700680272,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 32.71691609977324,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 33.18131519274377,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 33.645714285714284,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 34.13333333333333,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 34.59773242630386,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 35.085351473922906,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 35.54975056689342,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 36.014149659863946,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 36.501768707482995,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 36.989387755102044,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 37.198367346938774,
+    "column": 1,
+    "type": "bonus"
+  },
+  {
+    "time": 37.430566893424036,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 38.38258503401361,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 38.846984126984125,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 39.31138321995465,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 39.77578231292517,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 40.263401360544215,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 40.72780045351474,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 41.21541950113379,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 41.67981859410431,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 42.14421768707483,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 42.63183673469388,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 43.0962358276644,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 43.56063492063492,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 44.04825396825397,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 44.51265306122449,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 45.00027210884354,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 45.464671201814056,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 45.92907029478458,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 46.393469387755104,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 46.88108843537415,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 47.275827664399095,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 47.69378684807256,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 48.11174603174603,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 48.55292517006803,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 49.017324263038546,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 49.48172335600907,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 49.96934240362812,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 50.43374149659864,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 50.6659410430839,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 50.89814058956916,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 51.36253968253968,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 51.85015873015873,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 52.33777777777778,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 52.8021768707483,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 53.26657596371882,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 53.75419501133787,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 54.21859410430839,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 54.63655328798186,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 55.077732426303854,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 55.51891156462585,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 55.98331065759637,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 56.42448979591837,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 56.86566893424036,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 57.330068027210885,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 57.79446712018141,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 57.980226757369614,
+    "column": 0,
+    "type": "bonus"
+  },
+  {
+    "time": 58.72326530612245,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 59.2108843537415,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 59.675283446712015,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 60.13968253968254,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 60.60408163265306,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 61.06848072562358,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 61.532879818594104,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 62.02049886621315,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 62.48489795918368,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 62.94929705215419,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 63.41369614512472,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 63.87809523809524,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 64.36571428571429,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 64.83011337868481,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 65.31773242630385,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 65.78213151927437,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 66.26975056689342,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 66.73414965986395,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 67.19854875283447,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 67.662947845805,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 68.12734693877552,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 68.61496598639455,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 69.1025850340136,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 69.56698412698412,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 70.03138321995465,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 70.49578231292517,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 70.72798185941043,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 71.44780045351474,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 71.91219954648525,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 72.3998185941043,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 72.86421768707483,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 73.32861678004535,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 73.8162358276644,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 74.28063492063492,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 74.76825396825397,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 75.2326530612245,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 75.72027210884353,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 76.18467120181406,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 76.64907029478458,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 77.1134693877551,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 77.36888888888889,
+    "column": 1,
+    "type": "bonus"
+  },
+  {
+    "time": 77.60108843537415,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 78.55310657596372,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 79.01750566893423,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 79.48190476190476,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 79.94630385487528,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 80.43392290249433,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 80.89832199546485,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 81.3859410430839,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 81.85034013605443,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 82.31473922902494,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 82.77913832199546,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 83.24353741496599,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 83.73115646258503,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 83.9633560090703,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 84.21877551020408,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 84.6831746031746,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 85.14757369614513,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 85.61197278911564,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 86.09959183673469,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 86.56399092970521,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 87.02839002267574,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 87.51600907029479,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 87.98040816326531,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 88.21260770975057,
+    "column": 1,
+    "type": "bonus"
+  },
+  {
+    "time": 88.44480725623583,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 89.39682539682539,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 89.88444444444444,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 90.34884353741496,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 90.83646258503401,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 91.30086167800454,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 91.76526077097506,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 92.22965986394559,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 92.48507936507937,
+    "column": 0,
+    "type": "bonus"
+  },
+  {
+    "time": 92.71727891156462,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 93.66929705215419,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 94.13369614512472,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 94.59809523809524,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 95.06249433106576,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 95.55011337868481,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 96.01451247165532,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 96.50213151927437,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 96.9665306122449,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 97.45414965986394,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 97.91854875283447,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 98.1275283446712,
+    "column": 4,
+    "type": "bonus"
+  },
+  {
+    "time": 98.38294784580499,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 99.33496598639456,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 99.79936507936507,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 99.98512471655329,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 100.75138321995465,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 101.21578231292517,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 101.6801814058957,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 102.16780045351474,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 102.63219954648527,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 103.1198185941043,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 103.58421768707483,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 104.07183673469387,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 104.5362358276644,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 105.00063492063492,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 105.46503401360545,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 105.9526530612245,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 106.417052154195,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 106.88145124716553,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 107.11365079365079,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 107.8334693877551,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 108.29786848072563,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 108.78548752834467,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 109.2498866213152,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 109.71428571428571,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 110.17868480725623,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 110.66630385487528,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 111.1307029478458,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 111.61832199546485,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 112.08272108843538,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 112.57034013605443,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 113.03473922902495,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 113.49913832199546,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 113.96353741496598,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 114.45115646258503,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 114.91555555555556,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 115.4031746031746,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 115.86757369614513,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 116.33197278911565,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 116.79637188208616,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 117.28399092970521,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 117.74839002267574,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 118.23600907029478,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 118.70040816326531,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 119.16480725623583,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 119.62920634920636,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 120.11682539682539,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 120.58122448979591,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 121.06884353741496,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 121.53324263038549,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 122.02086167800454,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 122.46204081632654,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 122.94965986394558,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 123.4140589569161,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 123.87845804988662,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 124.11065759637188,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 124.85369614512472,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 125.31809523809524,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 125.78249433106576,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 126.24689342403629,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 126.7112925170068,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 127.19891156462585,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 127.6865306122449,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 128.15092970521542,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 128.63854875283448,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 129.07972789115647,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 129.544126984127,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 130.03174603174602,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 130.47292517006804,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 130.9837641723356,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 131.44816326530614,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 131.91256235827663,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 132.4001814058957,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 132.86458049886622,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 133.35219954648525,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 133.561179138322,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 133.81659863945578,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 134.76861678004536,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 135.2330158730159,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 135.69741496598638,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 135.92961451247166,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 136.18503401360545,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 136.64943310657597,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 137.1138321995465,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 137.34603174603174,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 137.57823129251702,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 138.39092970521543,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 138.8088888888889,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 139.2500680272109,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 139.7144671201814,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 140.17886621315193,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 140.38784580498867,
+    "column": 4,
+    "type": "bonus"
+  },
+  {
+    "time": 141.15410430839003,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 141.59528344671202,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 142.036462585034,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 142.47764172335602,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 142.918820861678,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 143.36,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 143.801179138322,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 144.24235827664398,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 144.7067573696145,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 145.17115646258503,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 145.6587755102041,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 146.1231746031746,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 146.5875736961451,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 147.07519274376418,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 147.5395918367347,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 148.00399092970522,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 148.46839002267575,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 148.95600907029478,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 149.4204081632653,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 149.90802721088434,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 150.37242630385487,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 150.8368253968254,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 151.3012244897959,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 151.78884353741498,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 152.23002267573696,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 152.717641723356,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 153.20526077097506,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 153.66965986394558,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 154.1340589569161,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 154.59845804988663,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 155.08607709750567,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 155.5504761904762,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 156.0148752834467,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 156.24707482993196,
+    "column": 0,
+    "type": "bonus"
+  },
+  {
+    "time": 156.50249433106575,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 156.96689342403627,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 157.4312925170068,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 157.91891156462586,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 158.38331065759638,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 158.87092970521542,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 159.33532879818594,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 159.79972789115646,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 160.264126984127,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 160.75174603174602,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 161.21614512471655,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 161.68054421768707,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 162.16816326530613,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 162.63256235827666,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 163.09696145124715,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 163.58458049886622,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 164.04897959183674,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 164.53659863945578,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 165.0009977324263,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 165.46539682539682,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 165.92979591836735,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 166.1619954648526,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 166.41741496598638,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 167.11401360544218,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 167.36943310657597,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 167.8338321995465,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 168.29823129251702,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 168.53043083900226,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 168.76263038548754,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 169.7146485260771,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 170.17904761904762,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 170.66666666666666,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 171.13106575963718,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 171.5954648526077,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 172.08308390022677,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 172.5474829931973,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 173.03510204081633,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 173.49950113378685,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 173.96390022675737,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 174.4515192743764,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 174.91591836734693,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 175.38031746031746,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 175.86793650793652,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 176.33233560090702,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 176.81995464852608,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 177.2843537414966,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 177.74875283446713,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 177.98095238095237,
+    "column": 0,
+    "type": "bonus"
+  },
+  {
+    "time": 178.21315192743765,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 178.70077097505668,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 179.1651700680272,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 179.65278911564627,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 180.11718820861677,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 180.5815873015873,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 181.04598639455781,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 181.51038548752834,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 181.9980045351474,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 182.46240362811793,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 182.95002267573696,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 183.43764172335602,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 183.878820861678,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 184.36643990929704,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 184.83083900226757,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 185.2952380952381,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 185.78285714285715,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 186.2704761904762,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 186.7348752834467,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 187.19927437641724,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 187.66367346938776,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 188.1512925170068,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 188.61569160997732,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 189.10331065759638,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 189.5677097505669,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 190.0321088435374,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 190.49650793650792,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 190.984126984127,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 191.4485260770975,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 191.93614512471655,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 192.40054421768707,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 192.8649433106576,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 193.32934240362812,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 193.81696145124715,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 194.28136054421768,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 194.76897959183674,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 195.23337868480726,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 195.7209977324263,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 196.18539682539682,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 196.64979591836735,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 197.11419501133787,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 197.6018140589569,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 198.06621315192743,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 198.5538321995465,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 199.01823129251702,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 199.25043083900226,
+    "column": 4,
+    "type": "bonus"
+  },
+  {
+    "time": 199.48263038548754,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 200.4346485260771,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 200.89904761904762,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 201.38666666666666,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 201.85106575963718,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 202.08326530612246,
+    "column": 4,
+    "type": "bonus"
+  },
+  {
+    "time": 202.3154648526077,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 203.2674829931973,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 203.7318820861678,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 204.21950113378685,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 204.68390022675737,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 205.1482993197279,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 205.61269841269842,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 206.10031746031746,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 206.56471655328798,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 206.79691609977326,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 207.51673469387754,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 207.98113378684806,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 208.4455328798186,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 208.93315192743765,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 209.1653514739229,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 209.39755102040817,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 210.34956916099773,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 210.83718820861677,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 211.3015873015873,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 211.7659863945578,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 212.23038548752834,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 212.7180045351474,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 213.18240362811792,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 213.67002267573696,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 214.13442176870748,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 214.598820861678,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 215.06321995464853,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 215.55083900226757,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 215.78303854875284,
+    "column": 0,
+    "type": "bonus"
+  },
+  {
+    "time": 216.0152380952381,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 216.4796371882086,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 216.96725623582768,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 217.43165532879817,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 217.8960544217687,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 218.12825396825397,
+    "column": 1,
+    "type": "bonus"
+  },
+  {
+    "time": 218.38367346938776,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 218.84807256235828,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 219.3124716553288,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 219.80009070294784,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 220.26448979591837,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 220.49668934240364,
+    "column": 3,
+    "type": "bonus"
+  },
+  {
+    "time": 220.7288888888889,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 221.21650793650792,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 221.68090702947845,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 222.1685260770975,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 222.63292517006803,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 223.09732426303856,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 223.3295238095238,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 223.56172335600908,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 224.51374149659864,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 225.00136054421768,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 225.4657596371882,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 225.93015873015872,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 226.4177777777778,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 226.8821768707483,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 227.34657596371883,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 227.83419501133787,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 228.2985941043084,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 228.55401360544218,
+    "column": 2,
+    "type": "bonus"
+  },
+  {
+    "time": 228.78621315192743,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 229.25061224489795,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 229.71501133786848,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 230.179410430839,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 230.66702947845806,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 231.13142857142856,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 231.59582766439908,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 232.08344671201814,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 232.54784580498867,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 233.0122448979592,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 233.49986394557823,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 233.96426303854875,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 234.42866213151927,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 234.9162811791383,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 235.38068027210883,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 235.8682993197279,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 236.33269841269842,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 236.79709750566894,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 237.28471655328798,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 237.7491156462585,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 238.21351473922903,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 238.67791383219955,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 239.16553287981858,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 239.6299319727891,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 240.11755102040817,
+    "column": 3,
+    "type": "star"
+  },
+  {
+    "time": 240.5819501133787,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 241.06956916099773,
+    "column": 0,
+    "type": "star"
+  },
+  {
+    "time": 241.53396825396825,
+    "column": 1,
+    "type": "star"
+  },
+  {
+    "time": 241.99836734693878,
+    "column": 2,
+    "type": "star"
+  },
+  {
+    "time": 242.4627664399093,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 242.92716553287983,
+    "column": 4,
+    "type": "star"
+  },
+  {
+    "time": 243.41478458049886,
+    "column": 0,
+    "type": "star"
+  }
+]
